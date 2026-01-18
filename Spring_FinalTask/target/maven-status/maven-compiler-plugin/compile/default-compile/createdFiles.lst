@@ -1,0 +1,5 @@
+ru\gb\Spring_FinalTask\SpringFinalTaskApplication.class
+ru\gb\Spring_FinalTask\controller\NoteController.class
+ru\gb\Spring_FinalTask\model\Note.class
+ru\gb\Spring_FinalTask\services\FileGateway.class
+ru\gb\Spring_FinalTask\configuration\IntegrationConfig.class
